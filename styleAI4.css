@@ -1,0 +1,171 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family:cursive;
+    background-color: #FFF6E5;
+}
+
+/* Heading */
+.heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vmin;
+    font-size: 1.5rem;
+}
+.heading .msg {
+    padding-top: 6vmin;
+    font-weight: bold;
+    font-size: 7vmin;
+}
+
+.heading .msg,
+.font-props {
+    color: #4A3C31; 
+    font-weight: bold;
+    font-size: 7vmin;
+    -webkit-text-stroke: 1px #EDE1D6; /* Creamy beige border */
+    text-shadow:
+        -1px -1px 0 #EDE1D6,
+        1px -1px 0 #EDE1D6,
+        -1px 1px 0 #EDE1D6,
+        1px 1px 0 #EDE1D6;
+}
+
+/* Container for the board */
+.outercont {
+    margin-top: 5vmin;
+    margin-bottom: 5vmin;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Tic Tac Toe board container */
+.container {
+    width: 58vmin;
+    height: 58vmin;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    border-radius: 10px;
+    background-color: #FFD9B3; /* Light peach */
+    padding: 1vmin;
+}
+
+/* Each box in the board */
+.box {
+    height: 18vmin;
+    width: 18vmin;
+    font-size: 14vmin;
+    color: #4A3C31; /* Deep warm brown */
+    border: none;
+    border-radius: 10px;
+    background-color: #FFE6CC; /* Warm beige */
+    transition: background-color 0.3s, box-shadow 0.3s;
+    -webkit-text-stroke: 1px #EDE1D6;
+    text-shadow:
+        -1px -1px 0 #EDE1D6,
+        1px -1px 0 #EDE1D6,
+        -1px 1px 0 #EDE1D6,
+        1px 1px 0 #EDE1D6;
+}
+
+.box:hover:not(.clicked) {
+    background-color: #FFBC9A; /* Soft coral */
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(74, 60, 49, 0.2);
+}
+
+/* Background color after a box is clicked */
+.box.clicked {
+    background-color: #D9A67A; /* Muted clay */
+    cursor: not-allowed;
+    color: #4A3C31;
+    box-shadow: none;
+}
+
+/* Highlight winning combination */
+.win-highlight {
+    background-color: #B66E4E !important; /* Rich terra cotta */
+    color: #EDE1D6; /* Creamy beige for contrast */
+    font-weight: bold;
+    box-shadow: 0 0 12px #7A5C47;
+    -webkit-text-stroke: 1px #EDE1D6;
+    text-shadow:
+        -1px -1px 0 #EDE1D6,
+        1px -1px 0 #EDE1D6,
+        -1px 1px 0 #EDE1D6,
+        1px 1px 0 #EDE1D6;
+}
+
+/* Winner message container */
+.outer-winner-msg {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-size: 1.5rem;
+    margin-top: -4vmin;
+    color: #4A3C31;
+    -webkit-text-stroke: 1px #EDE1D6;
+    text-shadow:
+        -1px -1px 0 #EDE1D6,
+        1px -1px 0 #EDE1D6,
+        -1px 1px 0 #EDE1D6,
+        1px 1px 0 #EDE1D6;
+}
+
+/* Utility class to hide elements */
+.hide {
+    display: none;
+}
+
+/* General button styling */
+.btn-props {
+    background-color: #7A5C47; /* Muted warm tan */
+    border: none;
+    border-radius: 10px;
+    color: #EDE1D6; /* Creamy beige */
+    transition: background-color 0.3s ease, box-shadow 0.3s;
+    font-weight: bold;
+    -webkit-text-stroke: 1px #EDE1D6;
+    text-shadow:
+        -1px -1px 0 #EDE1D6,
+        1px -1px 0 #EDE1D6,
+        -1px 1px 0 #EDE1D6,
+        1px 1px 0 #EDE1D6;
+}
+
+/* Restart button specifics */
+.restart-btn {
+    background-color:#FFD9B3;
+    margin-top: 12px;
+    height: 10vmin;
+    width: 45vmin;
+    font-size: 5vmin;
+    font-weight: bold;
+    color: #7A5C47;
+    border: 2px solid #7A5C47;
+    -webkit-text-stroke: 1px #EDE1D6;
+    text-shadow:
+        -1px -1px 0 #EDE1D6,
+        1px -1px 0 #EDE1D6,
+        -1px 1px 0 #EDE1D6,
+        1px 1px 0 #EDE1D6;
+}
+
+/* Restart button hover */
+.restart-btn:hover {
+    background-color: #5A4535; /* Darker warm brown */
+    color: #FFD9B3;
+    text-shadow:
+        -1px -1px 0 #5A4535,
+        1px -1px 0 #5A4535,
+        -1px 1px 0 #5A4535,
+        1px 1px 0 #5A4535;
+    cursor: pointer;
+    box-shadow: 0 6px 10px rgba(90, 69, 53, 0.4);
+}

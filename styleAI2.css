@@ -1,0 +1,178 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #FFF6E5; /* Soft cream */
+    /* Adding a subtle text border globally can be heavy, so applying selectively */
+}
+
+/* Common text border style for all text elements */
+.text-bordered {
+    /* Text fill color will be overridden where needed */
+    -webkit-text-stroke: 1px #FFD9B3; /* Light peach stroke */
+    text-shadow:
+        -1px -1px 0 #FFD9B3,
+        1px -1px 0 #FFD9B3,
+        -1px 1px 0 #FFD9B3,
+        1px 1px 0 #FFD9B3;
+}
+
+/* Heading */
+.heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vmin;
+    font-size: 1.5rem;
+    color: #5B3A29; /* Dark brown */
+}
+.heading .msg {
+    padding-top: 6vmin;
+    font-weight: bold;
+    font-size: 7vmin;
+}
+
+/* Apply text border to heading text */
+.heading .msg,
+.font-props {
+    color: #5B3A29; /* Dark brown */
+    font-weight: bold;
+    font-size: 7vmin;
+    -webkit-text-stroke: 1px #FFD9B3;
+    text-shadow:
+        -1px -1px 0 #FFD9B3,
+        1px -1px 0 #FFD9B3,
+        -1px 1px 0 #FFD9B3,
+        1px 1px 0 #FFD9B3;
+}
+
+/* Container for the board */
+.outercont {
+    margin-top: 5vmin;
+    margin-bottom: 5vmin;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Tic Tac Toe board container */
+.container {
+    width: 58vmin;
+    height: 58vmin;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    border-radius: 10px;
+    background-color: #FFD9B3; /* Light peach */
+    padding: 1vmin;
+}
+
+/* Each box in the board */
+.box {
+    height: 18vmin;
+    width: 18vmin;
+    font-size: 14vmin;
+    color: #5B3A29; /* Dark brown text */
+    border: none;
+    border-radius: 10px;
+    background-color: #FFE6CC; /* Warm beige */
+    transition: background-color 0.3s, box-shadow 0.3s;
+    -webkit-text-stroke: 1px #FFD9B3;
+    text-shadow:
+        -1px -1px 0 #FFD9B3,
+        1px -1px 0 #FFD9B3,
+        -1px 1px 0 #FFD9B3,
+        1px 1px 0 #FFD9B3;
+}
+
+/* Hover effect for boxes (only if not clicked) */
+.box:hover:not(.clicked) {
+    background-color: #FFBC9A; /* Soft coral */
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(91, 58, 41, 0.2);
+}
+
+/* Background color after a box is clicked */
+.box.clicked {
+    background-color: #D9A67A; /* Muted clay */
+    cursor: not-allowed;
+    color: #5B3A29; /* Keep text color consistent */
+    box-shadow: none;
+}
+
+/* Highlight winning combination */
+.win-highlight {
+    background-color: #B66E4E !important; /* Rich terra cotta */
+    color: #FFF6E5; /* Soft cream for contrast */
+    font-weight: bold;
+    box-shadow: 0 0 12px #A3612A;
+    -webkit-text-stroke: 1px #FFD9B3;
+    text-shadow:
+        -1px -1px 0 #FFD9B3,
+        1px -1px 0 #FFD9B3,
+        -1px 1px 0 #FFD9B3,
+        1px 1px 0 #FFD9B3;
+}
+
+/* Winner message container */
+.outer-winner-msg {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-size: 1.5rem;
+    margin-top: -4vmin;
+    color: #5B3A29; /* Dark brown */
+    -webkit-text-stroke: 1px #FFD9B3;
+    text-shadow:
+        -1px -1px 0 #FFD9B3,
+        1px -1px 0 #FFD9B3,
+        -1px 1px 0 #FFD9B3,
+        1px 1px 0 #FFD9B3;
+}
+
+/* Utility class to hide elements */
+.hide {
+    display: none;
+}
+
+/* General button styling */
+.btn-props {
+    background-color: #C67C4E; /* Warm terra */
+    border: none;
+    border-radius: 10px;
+    color: #FFF6E5; /* Soft cream */
+    transition: background-color 0.3s ease, box-shadow 0.3s;
+    font-weight: bold;
+    -webkit-text-stroke: 1px #FFD9B3;
+    text-shadow:
+        -1px -1px 0 #FFD9B3,
+        1px -1px 0 #FFD9B3,
+        -1px 1px 0 #FFD9B3,
+        1px 1px 0 #FFD9B3;
+}
+
+/* Restart button specifics */
+.restart-btn {
+    margin-top: 12px;
+    height: 10vmin;
+    width: 45vmin;
+    font-size: 5vmin;
+    font-weight: bold;
+    color: #FFF6E5;
+    -webkit-text-stroke: 1px #FFD9B3;
+    text-shadow:
+        -1px -1px 0 #FFD9B3,
+        1px -1px 0 #FFD9B3,
+        -1px 1px 0 #FFD9B3,
+        1px 1px 0 #FFD9B3;
+}
+
+/* Restart button hover */
+.restart-btn:hover {
+    background-color: #A3612A; /* Deep copper */
+    cursor: pointer;
+    box-shadow: 0 6px 10px rgba(163, 97, 42, 0.4);
+}

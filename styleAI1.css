@@ -1,0 +1,127 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e0f7fa; /* Light teal background */
+}
+
+/* Heading */
+.heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vmin;
+    font-size: 1.5rem;
+}
+
+/* Message padding */
+.msg {
+    padding-top: 6vmin;
+}
+
+/* Font styling */
+.font-props {
+    font-weight: bold;
+    color: #004d40; /* Deep navy */
+    font-size: 7vmin;
+}
+
+/* Container for the board */
+.outercont {
+    margin-top: 5vmin;
+    margin-bottom: 5vmin;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Tic Tac Toe board container */
+.container {
+    width: 58vmin;
+    height: 58vmin;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    border-radius: 10px;
+    background-color: #b2ebf2; /* Pale blue */
+    padding: 1vmin;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Each box in the board */
+.box {
+    height: 18vmin;
+    width: 18vmin;
+    font-size: 14vmin;
+    color: #004d40; /* Deep navy text */
+    border: none;
+    border-radius: 10px;
+    background-color: #e0f7fa; /* Light teal */
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+/* Hover effect for boxes (only if not clicked) */
+.box:hover:not(.clicked) {
+    background-color: #ffab91; /* Coral */
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Background color after a box is clicked */
+.box.clicked {
+    background-color: #a5d6a7; /* Light green */
+    cursor: not-allowed;
+    color: #004d40; /* Keep text color consistent */
+    box-shadow: none;
+}
+
+/* Highlight winning combination */
+.win-highlight {
+    background-color: #66bb6a !important; /* Emerald green */
+    color: white;
+    font-weight: bold;
+    box-shadow: 0 0 12px #388e3c;
+}
+
+/* Winner message container */
+.outer-winner-msg {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-size: 1.5rem;
+    margin-top: -4vmin;
+}
+
+/* Utility class to hide elements */
+.hide {
+    display: none;
+}
+
+/* General button styling */
+.btn-props {
+    background-color: #26c6da; /* Aqua */
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    transition: background-color 0.3s ease, box-shadow 0.3s;
+}
+
+/* Restart button specifics */
+.restart-btn {
+    margin-top: 12px;
+    height: 10vmin;
+    width: 45vmin;
+    font-size: 5vmin;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+/* Restart button hover */
+.restart-btn:hover {
+    background-color: #00acc1;
+    cursor: pointer;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+}
